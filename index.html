@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>meet Ananta. a UXID student, researcher &amp; product thinker.</title>
+  <meta name="description" content="Portfolio of Ananta Dimri — B.Des User Experience and Interaction Design (UXID) student. Featuring Second Life, The Psychology of FoMO, From Lecture to YouTube, and Theory vs Practical." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Minimalist Floating Top Bar (Reference-inspired wordmark + dot menu trigger) -->
+  <header class="zine-header" id="zine-header">
+    <a href="#top" class="hand-logo" aria-label="Ananta Dimri home">
+      <span>Ananta</span>
+      <svg class="logo-spark" viewBox="0 0 28 28" width="22" height="22" aria-hidden="true">
+        <path d="M14 2 C15 9, 19 13, 26 14 C19 15, 15 19, 14 26 C13 19, 9 15, 2 14 C9 13, 13 9, 14 2 Z" fill="currentColor" />
+      </svg>
+    </a>
+
+    <div class="header-right-actions">
+      <button type="button" class="header-pill-resume" data-open-resume>[ RESUME ]</button>
+      <button type="button" class="menu-trigger" id="menu-trigger" aria-expanded="false" aria-controls="menu-overlay" aria-label="Open navigation menu">
+        <span class="hamburger-lines" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <span class="scroll-dot" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-Screen Dark Overlay Navigation -->
+  <div class="menu-overlay" id="menu-overlay" hidden>
+    <div class="menu-overlay-top">
+      <span class="hand-logo is-light">
+        <span>Ananta</span>
+        <svg class="logo-spark" viewBox="0 0 28 28" width="22" height="22" aria-hidden="true">
+          <path d="M14 2 C15 9, 19 13, 26 14 C19 15, 15 19, 14 26 C13 19, 9 15, 2 14 C9 13, 13 9, 14 2 Z" fill="currentColor" />
+        </svg>
+      </span>
+      <button type="button" class="menu-close-btn" id="menu-close" aria-label="Close navigation menu">
+        ✕
+      </button>
+    </div>
+
+    <div class="menu-overlay-grid">
+      <nav class="menu-links" aria-label="Full screen navigation">
+        <a href="#top" class="menu-big-link is-current" data-menu-close><span class="menu-dot-active">•</span> HOME</a>
+        <a href="#work" class="menu-big-link" data-menu-close>WORK</a>
+        <a href="#capabilities" class="menu-big-link" data-menu-close>CAPABILITIES</a>
+        <a href="#faq" class="menu-big-link" data-menu-close>Q&amp;A</a>
+        <button type="button" class="menu-big-link menu-big-btn" data-open-resume data-menu-close>RESUME</button>
+      </nav>
+
+      <div class="menu-visual-col">
+        <div class="menu-bw-card">
+          <img src="assets/images/ananta-portrait.jpg" alt="Ananta Dimri portrait" />
+          <div class="menu-bw-caption">
+            <span>B.DES UXID · 2025–2029</span>
+            <strong>FIRST: SECOND LIFE → SECOND: FOMO</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-overlay-bottom">
+      <div class="menu-socials">
+        <a href="mailto:anantadimri777@gmail.com">EMAIL</a>
+        <a href="tel:+917409533955">PHONE</a>
+        <a href="assets/docs/Ananta_Dimri_UXID_Resume.pdf" target="_blank" rel="noopener">RESUME PDF</a>
+        <button type="button" data-open-case="second-life" data-menu-close>01 SECOND LIFE</button>
+        <button type="button" data-open-case="fomo" data-menu-close>02 FOMO</button>
+      </div>
+      <span class="menu-craft-note">DESIGNED WITH RESEARCH &amp; INTENT</span>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. HERO: Giant Display Framing Centered Portrait + Hand-Drawn UX Doodles -->
+    <section class="hero-stage">
+      <div class="hero-canvas">
+        <div class="hero-word-left-top" aria-hidden="true">HELLO</div>
+        <div class="hero-word-left-bot" aria-hidden="true">MEET</div>
+
+        <div class="hero-portrait-center">
+          <!-- Hand-drawn SVG doodles around portrait -->
+          <svg class="doodle doodle-left" viewBox="0 0 120 340" fill="none" aria-hidden="true">
+            <path d="M92 22 C45 64, 18 112, 54 166 C82 208, 22 252, 62 318" stroke="#DE4B2B" stroke-width="4" stroke-linecap="round"/>
+            <path d="M58 58 C24 98, 6 146, 36 196 C54 228, 12 268, 38 310" stroke="#DE4B2B" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M74 44 L82 32 L86 46 L100 44 L88 54 L94 68 L80 58 L68 66 L74 52 L62 46 Z" fill="#DE4B2B"/>
+          </svg>
+
+          <div class="portrait-cutout-card">
+            <img src="assets/images/ananta-portrait.jpg" alt="Portrait of Ananta Dimri, UXID student" />
+            <span class="sticker-tag">UXID ’29</span>
+          </div>
+
+          <svg class="doodle doodle-right" viewBox="0 0 120 340" fill="none" aria-hidden="true">
+            <path d="M24 38 C76 74, 88 128, 48 182 C20 220, 78 264, 42 322" stroke="#DE4B2B" stroke-width="4" stroke-linecap="round"/>
+            <path d="M54 74 C92 114, 102 162, 68 214 C48 244, 88 282, 62 326" stroke="#DE4B2B" stroke-width="2.5" stroke-linecap="round"/>
+            <!-- Hand-drawn UI cursor doodle -->
+            <path d="M62 120 L82 134 L72 138 L78 150 L72 153 L66 141 L58 148 Z" fill="#DE4B2B"/>
+          </svg>
+        </div>
+
+        <div class="hero-right-col">
+          <div class="mono-prompt">{{ uxid student · india }}</div>
+          <p class="hero-kicker-line">A UXID STUDENT, RESEARCHER &amp; INTERACTION DESIGNER.</p>
+          <h1 class="hero-word-right-bot">ANANTA</h1>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="hero-quick-actions">
+          <button type="button" class="zine-btn zine-btn-solid" data-open-case="second-life">
+            <span>01. SECOND LIFE CASE STUDY</span>
+            <span>→</span>
+          </button>
+          <button type="button" class="zine-btn zine-btn-outline" data-open-case="fomo">
+            <span>02. PSYCHOLOGY OF FOMO</span>
+            <span>→</span>
+          </button>
+          <button type="button" class="zine-btn zine-btn-ghost" data-open-resume>
+            [ VIEW RESUME ]
+          </button>
+        </div>
+        <div class="hero-scroll-hint">
+          <span>SCROLL TO EXPLORE</span>
+          <span class="mono-accent">↓</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. HANDWRITTEN STATEMENT INTERLUDE -->
+    <section class="manifesto-section" aria-label="Design manifesto">
+      <div class="manifesto-inner">
+        <svg class="mini-scribble scribble-1" viewBox="0 0 48 22" fill="none" aria-hidden="true">
+          <path d="M3 16 L10 5 L17 16 L24 5 L31 16 L38 5 L45 16" stroke="#DE4B2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <svg class="mini-scribble scribble-2" viewBox="0 0 48 22" fill="none" aria-hidden="true">
+          <path d="M3 16 L10 5 L17 16 L24 5 L31 16 L38 5 L45 16" stroke="#DE4B2B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+
+        <blockquote class="handwritten-quote">
+          “hi, i’m ananta dimri — combining user research, creative thinking, and interaction design to build intuitive, human-centred experiences… and exploring where AI takes design next.”
+        </blockquote>
+        <p class="quote-attribution">— b.des uxid · graphic era university</p>
+      </div>
+    </section>
+
+    <!-- 3. STICKY SPLIT CAPABILITIES SECTION -->
+    <section class="capabilities-section" id="capabilities">
+      <div class="container cap-grid">
+        <div class="cap-sticky">
+          <h2 class="display-red">I’M YOUR UXID<br />PERSON TO TURN<br />CHAOS INTO FLOW</h2>
+          <p class="cap-bio">
+            i listen to real users before touching pixels. from 28-person circular fashion surveys and 36-screen figma prototypes to campus qualitative interviews and structured user flows—i translate messy behaviour into clear interfaces, honest insights, and thoughtful systems.
+          </p>
+          <div class="cap-cta-row">
+            <a href="#work" class="mono-cta">[ SEE THE WORK ↓ ]</a>
+            <button type="button" class="mono-cta" data-open-resume>[ OPEN RESUME ]</button>
+          </div>
+        </div>
+
+        <div class="cap-words" id="cap-words">
+          <div class="cap-word is-lit">USER RESEARCH</div>
+          <div class="cap-word">USER FLOWS</div>
+          <div class="cap-word">WIREFRAMING</div>
+          <div class="cap-word">PROTOTYPING</div>
+          <div class="cap-word">INTERACTION DESIGN</div>
+          <div class="cap-word">INFORMATION DESIGN</div>
+          <div class="cap-word">NO-CODE &amp; FRAMER</div>
+          <div class="cap-word">AI-DRIVEN DESIGN</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. WORK SHOWCASE: Giant Typography Backdrop + Tilted Collage Cards (01 Second Life, 02 FoMO, 03 Lecture to YouTube, 04 Theory vs Practical) -->
+    <section class="work-collage-section" id="work">
+      <div class="container">
+        <div class="work-header-strip">
+          <div>
+            <span class="mono-tag">[ SELECTED WORK · STRICT ORDER: 01 SECOND LIFE → 02 FOMO ]</span>
+            <h2 class="work-giant-title">WORK I’M SUPER<br />PROUD OF.</h2>
+          </div>
+          <div class="work-filter-pills" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-chip is-active" data-filter="all">ALL (4)</button>
+            <button type="button" class="filter-chip" data-filter="product">PRODUCT &amp; UI (1)</button>
+            <button type="button" class="filter-chip" data-filter="research">UX RESEARCH (3)</button>
+          </div>
+        </div>
+
+        <div class="collage-grid" id="collage-grid">
+          <!-- Populated in strict order by js/app.js:
+               01 Second Life, 02 FoMO, 03 Lecture to YouTube, 04 Theory vs Practical -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. NUMBERED Q&A / FAQ (Reference-style 01–06) -->
+    <section class="faq-section" id="faq">
+      <div class="container faq-container">
+        <span class="mono-tag">[ BEFORE YOU ASK... ]</span>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <span class="faq-num">01</span>
+            <h3>WHAT ARE YOU WORKING ON RIGHT NOW?</h3>
+            <p>i’m a B.Des UXID student at Graphic Era Deemed to be University (2025–2029), researching human behaviour, designing end-to-end mobile concepts like <em>Second Life</em>, and crafting interactive prototypes in Figma and Framer.</p>
+          </article>
+
+          <article class="faq-item">
+            <span class="faq-num">02</span>
+            <h3>WHY LEAD WITH SECOND LIFE &amp; FOMO?</h3>
+            <p>because together they show how i think. <em>Second Life</em> is end-to-end product design—28 survey responses, 5-tab IA, hand-drawn wireframes, and 36 UI screens. <em>The Psychology of FoMO</em> is pure human research—campus interviews at UPES &amp; GEU exploring social exclusion, sleep, focus, and coping.</p>
+          </article>
+
+          <article class="faq-item">
+            <span class="faq-num">03</span>
+            <h3>WHAT’S YOUR TOOLKIT &amp; AI WORKFLOW?</h3>
+            <p>figma and framer are home base for flows, UI systems, and interactive builds, backed by photoshop, illustrator, and premiere pro. i also work alongside ChatGPT and Claude to interrogate research patterns, stress-test UX copy, and explore AI-driven interaction ideas.</p>
+          </article>
+
+          <article class="faq-item">
+            <span class="faq-num">04</span>
+            <h3>HOW DO YOU WORK WITH FEEDBACK?</h3>
+            <p>with curiosity, zero ego, and rapid iteration. feedback-based revisions are how good ideas become sharp products—give me specific critique and i’ll come back with three cleaner ways to solve the hierarchy.</p>
+          </article>
+
+          <article class="faq-item">
+            <span class="faq-num">05</span>
+            <h3>WHAT MAKES YOUR UXID WORK HONEST?</h3>
+            <p>rigour without fluff. in every case study i separate observed evidence from hypotheses—explicitly noting where sample sizes are descriptive (n=28 or n=56) and which prototypes still need formal usability testing.</p>
+          </article>
+
+          <article class="faq-item">
+            <span class="faq-num">06</span>
+            <h3>WHAT KIND OF TEAM ARE YOU LOOKING FOR?</h3>
+            <p>product teams, studios, and mentors who care about both human behaviour and visual craft—and are open to a hungry UXID student ready to research, wireframe, prototype, and ship.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. LAYERED CLOSING CTA -->
+    <section class="hire-cta-section" id="contact">
+      <div class="hire-script-bg" aria-hidden="true">
+        <span>let’s design something meaningful. let’s design something meaningful. let’s design something meaningful.</span>
+        <span>human-centred research + interaction craft. human-centred research + interaction craft.</span>
+        <span>let’s design something meaningful. let’s design something meaningful. let’s design something meaningful.</span>
+      </div>
+
+      <div class="container hire-foreground">
+        <span class="mono-tag">[ OPEN FOR UX/UI &amp; UX RESEARCH COLLABORATIONS ]</span>
+        <h2 class="hire-giant-red">LET’S BUILD<br />HUMAN-CENTRED<br />EXPERIENCES.</h2>
+
+        <div class="contact-strip">
+          <div class="contact-chip">
+            <a href="mailto:anantadimri777@gmail.com">anantadimri777@gmail.com</a>
+            <button type="button" data-copy="anantadimri777@gmail.com">COPY</button>
+          </div>
+          <div class="contact-chip">
+            <a href="tel:+917409533955">+91 7409533955</a>
+            <button type="button" data-copy="+91 7409533955">COPY</button>
+          </div>
+          <a href="assets/docs/Ananta_Dimri_UXID_Resume.pdf" download class="zine-btn zine-btn-solid">
+            DOWNLOAD RESUME PDF ↓
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. ZINE FOOTER WITH GIANT WATERMARK -->
+  <footer class="zine-footer">
+    <div class="container">
+      <div class="footer-top-row">
+        <a href="#top" class="mono-cta">[ BACK TO TOP ↑ ]</a>
+      </div>
+
+      <div class="footer-main-grid">
+        <div class="footer-left">
+          <span class="hand-logo">
+            <span>Ananta</span>
+            <svg class="logo-spark" viewBox="0 0 28 28" width="20" height="20" aria-hidden="true">
+              <path d="M14 2 C15 9, 19 13, 26 14 C19 15, 15 19, 14 26 C13 19, 9 15, 2 14 C9 13, 13 9, 14 2 Z" fill="currentColor" />
+            </svg>
+          </span>
+          <p class="footer-note">i’m even better in conversation.<br />say hi anytime.</p>
+          <div class="footer-socials">
+            <a href="mailto:anantadimri777@gmail.com">EMAIL</a>
+            <a href="tel:+917409533955">PHONE</a>
+            <button type="button" data-open-resume>RESUME</button>
+            <a href="assets/docs/Ananta_Dimri_UXID_Resume.pdf" target="_blank" rel="noopener">PDF</a>
+          </div>
+        </div>
+
+        <div class="footer-right-nav">
+          <div class="footer-nav-col">
+            <a href="#work">WORK <span>01</span></a>
+            <a href="#capabilities">CAPABILITIES <span>02</span></a>
+            <a href="#faq">Q&amp;A <span>03</span></a>
+            <a href="#contact">CONTACT <span>04</span></a>
+          </div>
+          <div class="footer-nav-col">
+            <button type="button" data-open-case="second-life">SECOND LIFE <span>01</span></button>
+            <button type="button" data-open-case="fomo">PSYCHOLOGY OF FOMO <span>02</span></button>
+            <button type="button" data-open-case="lecture-to-youtube">LECTURE TO YOUTUBE <span>03</span></button>
+            <button type="button" data-open-case="theory-vs-practical">THEORY VS PRACTICAL <span>04</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-meta-bar">
+        <span>HANDMADE WITH RESEARCH, EMPATHY &amp; PIXELS</span>
+        <span>© 2026 ANANTA DIMRI · UXID PORTFOLIO</span>
+      </div>
+    </div>
+
+    <div class="footer-watermark" aria-hidden="true">DESIGN WITH INTENT</div>
+  </footer>
+
+  <!-- Floating 3D-style Red Mail Button (Reference signature) -->
+  <a href="mailto:anantadimri777@gmail.com" class="floating-mail-btn" aria-label="Email Ananta Dimri" title="Say hi: anantadimri777@gmail.com">
+    <svg viewBox="0 0 64 46" width="46" height="34" aria-hidden="true">
+      <rect x="2" y="2" width="60" height="42" rx="10" fill="#DE4B2B" stroke="#8C230E" stroke-width="2"/>
+      <path d="M4 6 L32 26 L60 6" fill="none" stroke="#F4F2E8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M32 20 C30 16, 24 16, 24 20.5 C24 24.5, 32 29, 32 29 C32 29, 40 24.5, 40 20.5 C40 16, 34 16, 32 20 Z" fill="#F4F2E8"/>
+    </svg>
+  </a>
+
+  <!-- Full-Screen Case Study Reader Modal -->
+  <div class="modal-backdrop" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-title" hidden>
+    <div class="case-reader">
+      <header class="reader-topbar">
+        <div class="reader-topbar-left">
+          <button type="button" class="reader-back-btn" id="close-case-modal">← Back to Portfolio</button>
+          <span class="reader-crumb" id="case-modal-kicker">Case Study</span>
+        </div>
+        <div class="reader-topbar-right">
+          <a href="#" target="_blank" rel="noopener" class="zine-btn zine-btn-sm zine-btn-outline" id="case-pdf-link">
+            Open Original PDF ↗
+          </a>
+        </div>
+      </header>
+
+      <div class="reader-body" id="case-modal-body"></div>
+      <footer class="reader-footer" id="case-modal-footer"></footer>
+    </div>
+  </div>
+
+  <!-- Resume Preview Modal -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title" hidden>
+    <div class="resume-dialog">
+      <header class="reader-topbar">
+        <div class="reader-topbar-left">
+          <button type="button" class="reader-back-btn" id="close-resume-modal">← Close</button>
+          <span class="reader-crumb" id="resume-modal-title">Ananta Dimri — UXID Resume</span>
+        </div>
+        <div class="reader-topbar-right">
+          <a href="assets/docs/Ananta_Dimri_UXID_Resume.pdf" download class="zine-btn zine-btn-sm zine-btn-solid">
+            Download PDF ↓
+          </a>
+        </div>
+      </header>
+
+      <div class="resume-sheet-wrap">
+        <article class="resume-sheet">
+          <div class="resume-sheet-head">
+            <div>
+              <h2>ANANTA DIMRI</h2>
+              <p class="resume-subtitle">UXID DESIGNER</p>
+            </div>
+            <div class="resume-contact-meta">
+              <span>+91 7409533955</span>
+              <span>anantadimri777@gmail.com</span>
+            </div>
+          </div>
+
+          <section class="resume-block">
+            <h3>Profile</h3>
+            <p>User Experience and Interaction Design student with a foundation in user research, wireframing, prototyping, interaction design and digital product design. Interested in translating user needs into intuitive, accessible and visually engaging experiences.</p>
+          </section>
+
+          <section class="resume-block">
+            <h3>Academic Projects</h3>
+            <div class="resume-entry">
+              <div class="resume-entry-head">
+                <strong>SECOND LIFE – Circular Fashion Platform</strong>
+                <button type="button" class="inline-case-link" data-open-case="second-life">Open Case Study →</button>
+              </div>
+              <p class="resume-entry-sub">UXID | Academic Project</p>
+              <ul>
+                <li>Designed a sustainable fashion platform concept for buying, reselling and donating pre-owned clothing.</li>
+                <li>Explored ideation, user journeys, user flows, wireframing, mood boards, interface design and prototyping.</li>
+              </ul>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-entry-head">
+                <strong>THE PSYCHOLOGY OF FOMO</strong>
+                <button type="button" class="inline-case-link" data-open-case="fomo">Open Case Study →</button>
+              </div>
+              <p class="resume-entry-sub">UX Research | Academic Team Project</p>
+              <ul>
+                <li>Explored how fear of missing out influences students’ emotions, social media behaviour and daily routines through qualitative interviews.</li>
+                <li>Synthesized key observations, participant quotes and behavioural patterns into research insights and potential UX design opportunities.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>Education</h3>
+            <div class="resume-entry">
+              <div class="resume-entry-head">
+                <strong>Graphic Era Deemed to be University</strong>
+                <span>2025 – 2029</span>
+              </div>
+              <p class="resume-entry-sub">B.Des – User Experience and Interaction Design (UXID)</p>
+            </div>
+          </section>
+
+          <section class="resume-block">
+            <h3>Skills &amp; Tools</h3>
+            <p><strong>Design skills:</strong> User research, user flows, wireframing, prototyping, interface and interaction design, information design, no-code development.</p>
+            <p><strong>Tools:</strong> Figma, Adobe Photoshop, Adobe Illustrator, Adobe Premiere Pro, Framer, ChatGPT and Claude.</p>
+          </section>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

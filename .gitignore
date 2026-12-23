@@ -1,0 +1,10 @@
+# Local source materials (clean web-ready copies live in assets/)
+materials/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel local state
+.vercel
